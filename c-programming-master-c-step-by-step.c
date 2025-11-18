@@ -1,3 +1,11 @@
+/*
+ * Course: C Programming Master C Step By Step
+ * Platform: Embedded Systems
+ * Author: Ashraf S A AlMadhoun
+ * Purpose: Auto-generated metadata block to document the learning goals.
+ * Notes: Auto-generated metadata block (2025-11-18)
+ */
+
 #include <stdio.h> // Include I/O for printing output
 #include <string.h> // Include string.h for string operations
 
@@ -22,6 +30,7 @@ void print_student(const Student *s) { // Function to print student
 } // End function
 
 // Entry point
+// Main routine: orchestrates the c programming master c step by step scenario
 int main(void) { // Start of main function
   printf("C Programming: Master C Step by Step\n"); // Title output
   int data[] = {10, 20, 30, 40, 50}; // Initialize an integer array
